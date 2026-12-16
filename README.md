@@ -1,7 +1,7 @@
 # Diabetes Risk Classification using Random Forest and XGBoost
 
 **Author:** Swathi Puttu
-**Student ID:** 23012345
+**Student ID:** 24168791
 **Module:** 7PAM2002 Machine Learning and Neural Networks
 **Project framing:** Community clinic early screening
 
@@ -9,8 +9,8 @@
 
 This repository holds the code produced for the Individual Assignment of the module. It trains and compares a **Random Forest classifier** and an **XGBoost classifier** on the provided diabetes screening dataset (776 patient records, 8 input features, 1 binary outcome). Two notebooks are included; each was co-developed with the help of a different generative AI assistant:
 
-- `24168791_ChatGPT.ipynb` — notebook produced with **ChatGPT**
-- `24168791_Claude.ipynb` — notebook produced with **Claude**
+- `24168791_ChatGPT.ipynb` - notebook produced with **ChatGPT**
+- `24168791_Claude.ipynb` - notebook produced with **Claude**
 
 Both notebooks run end to end without manual edits in Google Colab, local Jupyter or Kaggle, and reproduce every figure referenced in the written report.
 
